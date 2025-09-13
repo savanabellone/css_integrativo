@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE-edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COMIXLAND</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>COMIXLAND</h1>
+            <nav>
+                <ul class="menu-principal">
+                    <li>
+                        <a href="#sobre-a-loja">Sobre a Loja</a>
+                    </li>
+                    <li>
+                        <a href="#novita">Novità</a>
+                    </li>
+                    <li>
+                        <a href="#">COMICS</a>
+                        <ul class="submenu">
+                            <li><a href="#">SUPEREROI PIU VENDUTOS</a></li>
+                            <li><a href="#">COLLEZIONE</a></li>
+                            <li><a href="#">PRE ORDINE</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="#">MANGA</a>
+                        <ul class="submenu">
+                            <li><a href="#">MANGA PIU VENDUTI</a></li>
+                            <li><a href="#">COLLEZIONE</a></li>
+                            <li><a href="#">PRE ORDINE</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="#contato">Contato</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="sobre-a-loja">
+        <div class="container">
+            <div class="sobre-loja-conteudo">
+                <img src="./photos/logo comixland.jpeg" alt="Logo Comixland">
+                <div class="texto-sobre">
+                    <h2>Sobre a loja</h2>
+                    <p>
+                        Bem-vindo(a) à COMIXLAND! Somos uma loja especializada em quadrinhos, mangás e graphic novels de todos os gêneros. Desde os clássicos de super-heróis até as novas promessas do mercado independente, aqui você encontra histórias que te farão viajar.
+                    </p>
+                    <p>
+                        Nossa missão é promover a cultura dos quadrinhos, oferecendo uma seleção curada de títulos e um espaço acolhedor para fãs e novos leitores. Venha nos visitar e mergulhe em um universo de histórias incríveis!
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="produtos">
+        <div class="container">
+            <h2>Nossas Edições em Destaque</h2>
+            <div class="produtos-grid">
+                <div class="produto-card">
+                    <img src="./photos/comic batman.jpeg" alt="BATMAN COMIC">
+                    <h3>Batman</h3>
+                    <p>
+                        O primeiro volume de um dos comics mais aclamados da atualidade. Acompanhe a saga de Batman em um mundo sombrio e violento.
+                    </p>
+                    <button>Adicionar ao carrinho</button>
+                </div>
+                <div class="produto-card">
+                    <img src="./photos/comic batman.jpeg" alt="HQ Batman: A Piada Mortal">
+                    <h3>Batman: A Piada Mortal</h3>
+                    <p>
+                        Uma das obras mais icônicas do Batman. Explore a origem trágica do Coringa neste clássico dos quadrinhos.
+                    </p>
+                    <button>Adicionar ao carrinho</button>
+                </div>
+                <div class="produto-card">
+                    <img src="./photos/comic infinity.jpeg" alt="Comic infinity">
+                    <h3>Infinity</h3>
+                    <p>
+                        A mais nova edição da aventura de Luffy e os Chapéus de Palha. Perfeito para os fãs que acompanham a jornada!
+                    </p>
+                    <button>Adicionar ao carrinho</button>
+                </div>
+                <div class="produto-card">
+                    <img src="./photos/comic infinity.jpeg" alt="SpiderMan comics">
+                    <h3>Watchmen</h3>
+                    <p>
+                        A aclamada obra de Alan Moore e Dave Gibbons. Uma história complexa e sombria que redefiniu o gênero de super-heróis.
+                    </p>
+                    <button>Adicionar ao carrinho</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="novita">
+        <div class="container">
+            <h2>Novidades</h2>
+            <p>Em breve, novas seções e produtos incríveis!</p>
+        </div>
+    </section>
+
+    <section id="contato">
+        <div class="container">
+            <h2>Contato</h2>
+            <div class="contato-flex">
+                <form>
+                    <label for="nome">Nome:</label>
+                    <input type="text" id="nome" name="nome" required>
+                    <label for="email">E-mail:</label>
+                    <input type="email" id="email" name="email" required>
+                    <label for="telefone">Telefone:</label>
+                    <input type="tel" id="telefone" name="telefone">
+                    <label for="mensagem">Mensagem:</label>
+                    <textarea id="mensagem" name="mensagem" required></textarea>
+                    <button type="submit" id="btn-enviar">Enviar</button>
+                </form>
+                <div class="info-contato">
+                    <div class="social-links">
+                        <a href="https://instagram.com" target="_blank">Instagram</a>
+                        <a href="https://facebook.com" target="_blank">Facebook</a>
+                    </div>
+                    <p>Telefone: (00) 1234-5678</p>
+                    <p>E-mail: contato@comixland.com</p>
+                    <p>Endereço: Rua dos Quadrinhos, 123 - Centro, SP</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <footer>
+        <div class="container">
+            <p>&copy; Todos os direitos reservados a Comixland. Esta página é apenas uma inspiração para fins didáticos.</p>
+        </div>
+    </footer>
+</body>
+</html>

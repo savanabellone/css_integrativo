@@ -1,0 +1,359 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Roboto, sans-serif;
+}
+
+.container {
+    max-width: 1024px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 16px;
+}
+
+/* Estilos do Cabeçalho e Menu */
+header {
+    background-color: #c0392b; /* Vermelho escuro */
+    padding: 24px 0;
+    color: #fff;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    font-size: 2em;
+}
+
+nav .menu-principal {
+    display: flex; /* Alinha os itens do menu lado a lado */
+    list-style: none;
+}
+
+nav li {
+    position: relative;
+    padding: 16px 12px;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.submenu {
+    display: none; /* Esconde o submenu por padrão */
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #c0392b;
+    list-style: none;
+    min-width: 200px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    z-index: 100;
+}
+
+.submenu li {
+    padding: 0;
+}
+
+.submenu a {
+    display: block;
+    padding: 12px 16px;
+}
+
+nav li:hover > .submenu {
+    display: block;
+}
+
+/* Estilos da Seção "Sobre a Loja" */
+#sobre-a-loja {
+    padding: 80px 0;
+    background-color: #f8f8f8;
+}
+
+.sobre-loja-conteudo {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+
+.sobre-loja-conteudo img {
+    /* CORREÇÃO APLICADA AQUI: */
+    width: 300px; 
+    max-width: 100%;
+    height: auto; 
+    
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.texto-sobre {
+    flex: 1; /* Garante que o texto ocupe o espaço restante */
+}
+
+.texto-sobre h2 {
+    font-size: 2.5em;
+    color: #333;
+    margin-bottom: 24px;
+}
+
+.texto-sobre p {
+    line-height: 1.6;
+    margin-bottom: 16px;
+    color: #555;
+}
+
+/* Estilos da Seção de Produtos */
+#produtos {
+    padding: 80px 0;
+}
+
+#produtos h2 {
+    text-align: center;
+    font-size: 2.5em;
+    color: #333;
+    margin-bottom: 40px;
+}
+
+.produtos-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.produto-card {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.produto-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.15);
+}
+
+.produto-card img {
+    max-width: 100%;
+    border-radius: 6px;
+    margin-bottom: 15px;
+}
+
+.produto-card h3 {
+    font-size: 1.2em;
+    color: #c0392b; /* Vermelho escuro */
+    margin-bottom: 10px;
+}
+
+.produto-card p {
+    font-size: 0.9em;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.produto-card button {
+    background-color: #c0392b;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.produto-card button:hover {
+    background-color: #a00a0a;
+}
+
+/* Estilos da Seção "Novità" */
+#novita {
+    padding: 80px 0;
+    text-align: center;
+    background-color: #f8f8f8;
+}
+
+#novita h2 {
+    font-size: 2.5em;
+    color: #333;
+    margin-bottom: 16px;
+}
+
+#novita p {
+    color: #555;
+}
+
+/* Estilos da Seção "Contato" */
+#contato {
+    padding: 80px 0;
+}
+
+#contato h2 {
+    text-align: center;
+    font-size: 2.5em;
+    color: #333;
+    margin-bottom: 40px;
+}
+
+.contato-flex {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+#contato form {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+#contato form label,
+#contato form input,
+#contato form textarea {
+    display: block;
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+#contato form input,
+#contato form textarea {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+#contato form textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+#contato form button {
+    background-color: #c0392b;
+    color: white;
+    border: none;
+    padding: 15px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+#contato form button:hover {
+    background-color: #a00a0a;
+}
+
+.info-contato {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.info-contato .social-links a {
+    display: inline-block;
+    margin-right: 15px;
+    color: #c0392b;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.info-contato p {
+    margin: 10px 0;
+    color: #555;
+}
+
+/* Estilos do Rodapé */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+}
+
+/* --- Media Queries para Responsividade --- */
+
+/* Layout Tablet (de 641px até 1023px) */
+@media screen and (min-width: 641px) and (max-width: 1023px) {
+    .container {
+        max-width: 90%;
+    }
+    
+    .sobre-loja-conteudo {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .produtos-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .contato-flex {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .info-contato .social-links {
+        margin-bottom: 20px;
+    }
+}
+
+/* Layout Mobile (até 640px) */
+@media screen and (max-width: 640px) {
+    header .container {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    header nav {
+        margin-top: 16px;
+    }
+    
+    header nav .menu-principal {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    header nav li {
+        margin-bottom: 8px;
+    }
+
+    .sobre-loja-conteudo {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+
+    .sobre-loja-conteudo img {
+        /* Garante que a imagem se ajuste bem em telas pequenas */
+        width: 100%;
+    }
+
+    .produtos-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .produto-card {
+        margin-bottom: 20px;
+    }
+    
+    .contato-flex {
+        flex-direction: column;
+    }
+
+    .info-contato {
+        text-align: center;
+    }
+
+    .info-contato .social-links {
+        margin-bottom: 20px;
+    }
+}
